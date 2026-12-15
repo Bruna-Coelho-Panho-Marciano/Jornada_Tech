@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jornada Tech — Tecnologia e IA</title>   
+    <meta name="description" content="Landing page sobre Tecnologia e Inteligência Artificial. Um espaço de estudos, fundamentos e evolução na área de tech.">
+    <meta name="theme-color" content="#0a192f">    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">    
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="top-menu-space"></div>
+  <label class="not-visible" for="close-menu">Fechar Menu</label>
+  <input class="close-menu" type="checkbox" id="close-menu" role="button" aria-label="Fechar Menu">
+  <aside class="menu">
+    <div>
+      <h1 class="logo">
+        <a onclick="document.getElementById('close-menu').checked = false;" href="#home">Jornada Tech</a>
+      </h1>
+      <nav>
+        <ul onclick="document.getElementById('close-menu').checked = false;">
+          <li class="hover-menu">
+            <a href="#intro">Introdução</a>
+          </li>
+          <li class="hover-menu">
+            <a href="#top-3">Top 3</a>
+          </li>
+          <li class="hover-menu">
+            <a href="#gallery">Galeria</a>
+          </li>
+          <li class="hover-menu">
+            <a href="#latest-work">Estudos</a>
+          </li>
+          <li class="hover-menu">
+            <a href="#levels">Níveis</a>
+          </li>
+          <li class="hover-menu">
+            <a href="#footer">Contato</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- HERO / HOME -->
+  <section class="section primary-background bg-svg-1">
+    <div id="home"></div>
+    <header id="main-header" class="main-header section-content">
+      <div class="main-header-content">
+        <h2>O futuro da Inteligência Artificial</h2>
+        <p>A inteligência artificial está transformando a forma como criamos, trabalhamos e resolvemos problemas. Nesta jornada, exploramos modelos de linguagem avançados, aprendizado de máquina e automação inteligente para construir as soluções tecnológicas de amanhã.</p>
+      </div>
+
+      <div class="main-header-logo">
+        <img src="assets/img/header.svg" alt="Ilustração de programação">
+      </div>
+    </header>
+  </section>
+
+  <!-- INTRO -->
+  <div id="intro" class="section white-background">
+    <div class="section-content">
+      <div class="text-container">
+        <article>
+          <h2>Introdução ao universo da IA</h2>
+          <p>A Inteligência Artificial deixou de ser ficção científica para se tornar o motor da nova revolução tecnológica. Hoje, modelos de linguagem e redes neurais profundas processam dados em escala global, permitindo que máquinas compreendam contexto, gerem conteúdo e tomem decisões complexas em milissegundos.</p>
+          <p>Nesta jornada, começamos pelos fundamentos do aprendizado de máquina e pela arquitetura dos modelos generativos. Entenderemos como os algoritmos evoluem a partir de grandes volumes de dados para reconhecer padrões, prever tendências e automatizar tarefas que antes exigiam exclusivamente a inteligência humana.</p>
+          <p>Por fim, exploramos a aplicação prática dessa tecnologia no dia a dia: desde assistentes de código e análise preditiva até agentes autônomos e sistemas de visão computacional. O objetivo é desmistificar a IA e mostrar como desenvolvedores e empresas podem utilizá-la para construir o futuro.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOP 3 TECNOLOGIAS -->
+  <section id="top-3" class="section primary-background bg-svg-1">
+    <div class="section-content portfolio">
+      <div class="full-height">
+        <header class="section-header">
+          <h2>Top 3 Tecnologias</h2>
+          <p>As três frentes que estão moldando o futuro da IA.</p>
+        </header>
+        <div class="grid-section">
+          <article>
+            <h3>Modelos Generativos</h3>
+            <p>Os grandes modelos de linguagem (LLMs) revolucionaram a forma como interagimos com computadores. Baseados na arquitetura Transformer, eles compreendem contexto, geram código, resumem documentos e criam experiências conversacionais naturais em escala global.</p>
+          </article>
+          <article>
+            <h3>Visão Computacional</h3>
+            <p>Redes neurais convolucionais e modelos de difusão permitem que máquinas "enxerguem" e interpretem o mundo real. Essa tecnologia já está presente no reconhecimento facial, em carros autônomos, diagnósticos médicos por imagem e na geração de artes digitais.</p>
+          </article>
+          <article>
+            <h3>Agentes Autônomos</h3>
+            <p>A próxima fronteira da IA são sistemas capazes de planejar, usar ferramentas e tomar decisões sozinhos para atingir objetivos complexos. Integrados a APIs e bancos de dados, os agentes automatizam fluxos de trabalho inteiros com mínima intervenção humana.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section id="gallery" class="section white-background">
+    <div class="section-content portfolio">
+      <div class="full-height">
+        <header class="section-header">
+          <h2>Galeria de Inovação</h2>
+          <p>Conceitos visuais sobre IA, dados e o futuro digital.</p>
+        </header>
+        <div class="grid-section">
+          <div class="gallery-images">
+            <img src="https://picsum.photos/800/800" alt="Rede neural abstrata" loading="lazy">
+          </div>
+          <div class="gallery-images">
+            <img src="https://picsum.photos/900/900" alt="Painel de dados e algoritmos" loading="lazy">
+          </div>
+          <div class="gallery-images">
+            <img src="https://picsum.photos/500/500" alt="Conceito de robótica" loading="lazy">
+          </div>
+          <div class="gallery-images">
+            <img src="https://picsum.photos/801/801" alt="Circuito integrado e processamento" loading="lazy">
+          </div>
+          <div class="gallery-images">
+            <img src="https://picsum.photos/904/904" alt="Visualização de dados em nuvem" loading="lazy">
+          </div>
+          <div class="gallery-images">
+            <img src="https://picsum.photos/505/505" alt="Interface futurista de IA" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTUDOS EM ANDAMENTO -->
+  <section id="latest-work" class="section primary-background bg-svg-1">
+    <div class="section-content portfolio">
+      <div class="full-height">
+        <h2>Estudos em Andamento</h2>
+        <div class="grid-section">
+          <article>
+            <h3>Explorando Python</h3>
+            <p>Aprendendo a sintaxe da linguagem, estruturas de dados e bibliotecas essenciais como NumPy e Pandas para dar os primeiros passos na análise de dados e automação de tarefas.</p>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Lógica</span>
+              <span class="tag">Iniciante</span>
+            </div>
+          </article>
+          <article>
+            <h3>Fundamentos de IA</h3>
+            <p>Estudando os conceitos básicos por trás da inteligência artificial: o que é Machine Learning, como funcionam os algoritmos e onde a tecnologia está presente no nosso dia a dia.</p>
+            <div class="tags">
+              <span class="tag">Teoria</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Curiosidades</span>
+            </div>
+          </article>
+          <article>
+            <h3>Próximos Passos</h3>
+            <p>Construindo uma base sólida em HTML, CSS e Python para, em breve, desenvolver meus primeiros projetos práticos e compartilhar minha evolução nesta jornada tecnológica.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">Evolução</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NÍVEIS DE APRENDIZADO -->
+  <section id="levels" class="section white-background">
+    <div class="section-content">
+      <div class="text-container">
+        <article>
+          <h2>Níveis de Aprendizado</h2>
+          <p>A jornada na Inteligência Artificial vai do entendimento dos conceitos básicos até a construção de sistemas complexos.
+             Conheça abaixo as três etapas fundamentais dessa evolução e o que você precisa dominar em cada uma delas.</p>
+          <div class="responsive-table">
+            <table>
+              <caption>
+                Comparativo de evolução nos estudos
+              </caption>
+              <thead>
+                <tr>
+                  <th>Iniciante</th>
+                  <th>Intermediário</th>
+                  <th>Avançado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Lógica e Python básico</td>
+                  <td>Machine Learning (Scikit-learn)</td>
+                  <td>Deep Learning e PyTorch</td>
+                </tr>
+                <tr>
+                  <td>Manipulação de dados</td>
+                  <td>Análise com Pandas e NumPy</td>
+                  <td>Arquitetura de Redes Neurais</td>
+                </tr>
+                <tr>
+                  <td>Fundamentos de IA</td>
+                  <td>APIs de LLMs e Prompting</td>
+                  <td>Agentes Autônomos e RAG</td>
+                </tr>
+                <tr>
+                  <td rowspan="2">Foco em Teoria e Lógica</td>
+                  <td>Visualização de Dados</td>
+                  <td>Deploy de modelos (MLOps)</td>
+                </tr>
+                <tr>
+                  <td>Estatística Básica</td>
+                  <td>Fine-tuning e Otimização</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td colspan="3">Objetivo final: Construir soluções reais com Inteligência Artificial</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ / CONTATO -->
+  <footer id="footer" class="footer bg-svg-1">
+    <div class="main-header section-content">
+      <div class="main-header-content">
+        <h2>Vamos aprender juntos?</h2>
+        <p>Estou em processo de aprendizado e explorando o universo da Inteligência Artificial e da programação. Se você também está estudando, tem alguma dica, indicação de conteúdo ou quer trocar uma ideia sobre tecnologia, me envie uma mensagem! Toda conversa é uma ótima oportunidade para evoluir.</p>
+      </div>
+      <div class="main-header-logo">
+        <img src="assets/img/footer.svg" alt="Ilustração de contato e tecnologia">
+      </div>
+      <div class="main-header-form">
+        <form id="contact-form" action="#" method="GET">
+          <fieldset style="width: 100%;">
+            <legend>Formulário de contato</legend>
+            <div class="form-grid">
+              <div>
+                <label for="fname">Nome</label>
+                <input type="text" id="fname" name="fname" placeholder="Seu primeiro nome" autocomplete="given-name" required>
+              </div>
+              <div>
+                <label for="lname">Sobrenome</label>
+                <input type="text" id="lname" name="lname" placeholder="Seu sobrenome" autocomplete="family-name" required>
+              </div>
+              <div>
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" autocomplete="email" required>
+              </div>
+              <div class="full-width">
+                <label for="message">Sua mensagem:</label>
+                <textarea id="message" name="message" placeholder="Me conte uma dica, uma dúvida ou o que você está estudando..." required></textarea>
+              </div>
+              <div class="full-width">
+                <button type="submit">Enviar mensagem</button>
+              </div>
+            </div>
+          </fieldset>
+        </form>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
