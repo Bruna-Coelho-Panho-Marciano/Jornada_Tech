@@ -12,14 +12,36 @@
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <div class="top-menu-space"></div>
-  <label class="not-visible" for="close-menu">Fechar Menu</label>
-  <input class="close-menu" type="checkbox" id="close-menu" role="button" aria-label="Fechar Menu">
+   <div class="top-menu-space"></div>  
+  <input
+    class="close-menu"
+    type="checkbox"
+    id="close-menu"
+    role="button"
+    aria-label="Abrir ou fechar menu" >
+
+  <!-- 2. BOTÃO HAMBÚRGUER (☰) - visível no celular -->
+  <label class="hamburger" for="close-menu" aria-label="Abrir menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </label>
+
+  <!-- 3. BOTÃO FECHAR (✕) - visível quando o menu está aberto -->
+  <label class="not-visible close-label" for="close-menu" aria-label="Fechar menu">
+    ✕
+  </label>
+
+  <!-- 4. O MENU -->
   <aside class="menu">
-    <div>
+    <div class="menu-header">
       <h1 class="logo">
-        <a onclick="document.getElementById('close-menu').checked = false;" href="#home">Jornada Tech</a>
+        <a
+          onclick="document.getElementById('close-menu').checked = false;"
+          href="#home"
+        >Jornada Tech</a>
       </h1>
+
       <nav>
         <ul onclick="document.getElementById('close-menu').checked = false;">
           <li class="hover-menu">
