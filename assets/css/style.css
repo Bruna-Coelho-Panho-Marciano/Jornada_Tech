@@ -4,11 +4,120 @@
   padding: 0;
 }
 
-html {
+html {    
   scroll-behavior: smooth;
 }
 
 body {
   font-family: sans-serif;
   padding-top: 70px; 
+}
+
+.close-menu{
+    display: none;
+}
+
+.hamburguer{
+    display: flex;
+    flex-direction: column;
+     gap: 24px; 
+
+}
+
+.hamburguer span{
+
+}
+
+.not-visible{
+    display: none;
+}
+
+.close-label{
+
+}
+
+.menu{
+
+}
+
+.menu .menu-header {    
+    display: flex;
+    flex-direction: row;   
+    align-items: center;    
+    justify-content: space-between;             
+    width: 100%;                  
+}   
+  
+
+.menu nav ul {    
+    display: flex;             
+    flex-direction: row;       
+    gap: 24px;                 
+    list-style: none;          
+   font-weight: bold;
+}
+
+ 
+
+
+.menu nav a {    
+    text-decoration: none;
+    color:black;
+
+}
+
+.logo a{
+    text-decoration: none;
+    color:black;
+}
+
+
+.close-menu:checked ~ .menu {
+ 
+}
+
+.close-menu:checked ~ .hamburger {
+  
+}
+
+.close-menu:checked ~ .close-label {
+  
+}
+
+body:has(.close-menu:checked) {
+  overflow: hidden;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+
+@media (min-width: 1024px) {  
+  .hamburger,
+  .close-label {
+  
+  }
+
+   .menu {
+   
+  }
+
+
+  .menu .menu-header {
+    .menu .menu-header {
+    display: flex;
+     flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+  }
+
+  .menu nav ul {
+   
+  }
+
+  .menu nav a {
+    
+  }
 }
