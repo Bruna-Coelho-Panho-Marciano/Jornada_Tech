@@ -31,8 +31,8 @@ h1, h2, h3 {
   width: 44px;
   height: 44px;
   cursor: pointer;
-  background-color: #0a192f;
-  padding: 8px;
+  background-color: #fff;
+  padding: 3px;
   border-radius: 8px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
 }
@@ -41,7 +41,7 @@ h1, h2, h3 {
   display: block;
   width: 25px;
   height: 3px;
-  background-color: #fff;
+  background-color: #0a192f;
 }
 
 .close-label {
@@ -78,7 +78,7 @@ h1, h2, h3 {
   width: 100%;
   height: 100vh;
   background-color: #0a192f;
-  color: #fff;                 
+  color: #fff;
   z-index: 1000;
   transition: left 0.3s ease-in-out;
   padding: 80px 20px 20px;
@@ -98,7 +98,7 @@ h1, h2, h3 {
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: 100%; 
+  width: 100%;
 }
 
 .menu .logo {
@@ -123,20 +123,46 @@ h1, h2, h3 {
   margin: 20px 0;
 }
 
-.menu a { 
+.menu a {
   text-decoration: none;
-  font-size: 22px;  
+  font-size: 22px;
   color: #fff;
   font-family: inherit;
 }
 
+.section,
+.section-content,
+.main-header {
+  width: 100%;
+  max-width: 100%;
+  margin-left: 0;
+  padding-left: 20px;
+  padding-right: 20px;
+  box-sizing: border-box;
+}
+
+.section.primary-background .main-header-content {
+  width: 100%;
+  text-align: left;
+}
+
+.section.primary-background .main-header-content h2 {
+  text-align: left;
+  margin: 0;
+  padding: 0;
+}
+
+.section.primary-background .main-header-content p {
+  text-align: left;
+}
+
 @media (min-width: 768px) {
+
   .top-menu-space {
     display: none;
   }
 
   .hamburguer,
-  .not-visible,
   .close-label {
     display: none !important;
   }
@@ -146,20 +172,20 @@ h1, h2, h3 {
     left: 0;
     width: 100%;
     height: auto;
-    background-color: #0a192f;
+    background-color: white;
     color: #fff;
-    padding: 15px 30px;  
+    padding: 15px 30px;
     display: flex;
     justify-content: center;
   }
- 
+
   .menu-header {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
     width: 100%;
-    max-width: 1100px;     
+    max-width: 1100px;
     margin: 0 auto;
     gap: 20px;
   }
@@ -168,26 +194,83 @@ h1, h2, h3 {
     margin-bottom: 0;
     font-size: 1.4rem;
     white-space: nowrap;
-    flex-shrink: 0;        
+    flex-shrink: 0;
   }
 
   .menu .logo a,
   .menu a {
-    color: #fff;
+    color: #0a192f;
     text-decoration: none;
+    font-weight: 600;
   }
 
   .menu ul {
     display: flex;
-    gap: 20px;            
+    gap: 20px;
     margin: 0;
     padding: 0;
     list-style: none;
-    flex-wrap: wrap;        
+    flex-wrap: wrap;
     justify-content: flex-end;
   }
 
   .menu li {
     margin: 0;
+  }
+ 
+  .section.primary-background {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 30px;
+  }
+ 
+  .main-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0;
+  }
+ 
+  .main-header-content {
+    flex: 1;
+    max-width: 520px;
+    text-align: left;
+  }
+
+  .main-header-content h2 {
+    font-size: 3.2rem;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 35px;
+    text-align: left;
+  }
+
+  .main-header-content p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    text-align: left;
+    font-weight: 500;
+  }
+  
+  .main-header-logo {
+    flex: 1;
+    max-width: 620px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .main-header-logo img {
+    width: 100%;
+    max-width: 620px;
+    height: auto;
+    display: block;
   }
 }
