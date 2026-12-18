@@ -35,6 +35,7 @@ h1, h2, h3 {
   padding: 3px;
   border-radius: 8px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  transition: all 300ms ease-in-out;
 }
 
 .hamburguer span {
@@ -42,6 +43,16 @@ h1, h2, h3 {
   width: 25px;
   height: 3px;
   background-color: #0a192f;
+}
+
+.hamburguer:hover,
+.hamburguer:active {
+  background-color: gray;
+}
+
+.hamburguer:hover span,
+.hamburguer:active span {
+  background-color: rgb(74, 67, 67);
 }
 
 .close-label {
@@ -69,6 +80,13 @@ h1, h2, h3 {
   border-radius: 8px;
   cursor: pointer;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.close-menu:checked ~ .close-label:hover,
+.close-menu:checked ~ .close-label:active {
+  background-color: gray;
+  color: rgb(74, 67, 67);
+  transition: all 300ms ease-in-out;
 }
 
 .menu {
@@ -141,6 +159,11 @@ h1, h2, h3 {
   box-sizing: border-box;
 }
 
+.main-header p {
+  text-align: justify !important;
+
+}
+
 .section.primary-background .main-header-content {
   width: 100%;
   text-align: left;
@@ -156,8 +179,25 @@ h1, h2, h3 {
   text-align: left;
 }
 
-@media (min-width: 768px) {
+.hover-menu:hover a {
+  color: gray;
+}
 
+#intro {
+  padding-top: 60px;
+  text-align: justify;
+}
+
+#top-3 .section-header h2 {
+  padding-top: 60px;
+}
+
+#gallery{
+  padding-top: 60px;
+}
+
+/* PC */
+@media (min-width: 768px) {
   .top-menu-space {
     display: none;
   }
@@ -195,13 +235,14 @@ h1, h2, h3 {
     font-size: 1.4rem;
     white-space: nowrap;
     flex-shrink: 0;
+    margin-bottom: 8px;
   }
 
   .menu .logo a,
   .menu a {
     color: #0a192f;
     text-decoration: none;
-    font-weight: 600;
+    font-weight: 600;   
   }
 
   .menu ul {
@@ -217,7 +258,7 @@ h1, h2, h3 {
   .menu li {
     margin: 0;
   }
- 
+
   .section.primary-background {
     min-height: 90vh;
     display: flex;
@@ -272,5 +313,44 @@ h1, h2, h3 {
     max-width: 620px;
     height: auto;
     display: block;
+  } 
+  
+  .hover-menu:hover a {
+    color: gray;
+  }
+
+  #intro .text-container h2{
+    font-size: 3.2rem;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 35px;
+    text-align: left;
+  }
+
+  #intro .text-container p{
+    font-size: 1.05rem;
+    line-height: 1.6;
+    text-align: justify;
+    font-weight: 500;
+    margin-bottom: -15px;
+  }
+
+  #top-3 .section-header h2{
+    font-size: 3.2rem;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 35px;
+    text-align: left;
+  }
+
+  #top-3 .section-header h3{
+    font-size: 1.09rem;
+  }
+
+  #top-3 .section-header p{
+    font-size: 1.05rem;
+    line-height: 1.6;
+    text-align: left;
+    font-weight: 500;
   }
 }
