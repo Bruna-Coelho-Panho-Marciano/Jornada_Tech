@@ -184,17 +184,64 @@ h1, h2, h3 {
 }
 
 #intro {
-  padding-top: 60px;
+  padding: 60px;
   text-align: justify;
+  background-color: white;
+  color: #0a192f;
 }
 
-#top-3 .section-header h2 {
-  padding-top: 60px;
+#top-3 {
+  /* padding: 60px;  */
+  margin-top: 60px; 
+  margin-bottom: 60px;
+}
+
+.p-justify {
+  text-align: justify;
 }
 
 #gallery{
   padding-top: 60px;
+  background-color: white;
+  color: #0a192f;
 }
+
+.gallery-images img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.grid-section {
+  display: grid;
+  grid-template-columns: 1fr; /* celular: 1 por linha */
+  gap: 16px;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.gallery-images {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+#latest-work{
+  padding: 60px;
+}
+
+
+#levels{
+  padding: 100px;
+  background-color: white;
+  color: #0a192f;
+}
+
+#footer{
+  padding: 60px;
+}
+
 
 /* PC */
 @media (min-width: 768px) {
@@ -260,7 +307,7 @@ h1, h2, h3 {
   }
 
   .section.primary-background {
-    min-height: 90vh;
+    min-height: 60vh;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -272,9 +319,9 @@ h1, h2, h3 {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    gap: 40px;
+    gap: 20px;
     width: 100%;
-    max-width: 1300px;
+    max-width: 900px;
     margin: 0 auto;
     padding: 0;
   }
@@ -317,9 +364,16 @@ h1, h2, h3 {
   
   .hover-menu:hover a {
     color: gray;
+  } 
+
+  #intro .text-container {
+    max-width: 900px;   
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
   }
 
-  #intro .text-container h2{
+  #intro .text-container h2 {
     font-size: 3.2rem;
     font-weight: 800;
     line-height: 1.15;
@@ -327,12 +381,12 @@ h1, h2, h3 {
     text-align: left;
   }
 
-  #intro .text-container p{
+  #intro .text-container p {
     font-size: 1.05rem;
     line-height: 1.6;
-    text-align: justify;
+    text-align: justify;      
     font-weight: 500;
-    margin-bottom: -15px;
+    margin-bottom: 30px;   
   }
 
   #top-3 .section-header h2{
@@ -340,17 +394,40 @@ h1, h2, h3 {
     font-weight: 800;
     line-height: 1.15;
     margin-bottom: 35px;
-    text-align: left;
+    text-align: center;
   }
 
   #top-3 .section-header h3{
-    font-size: 1.09rem;
+    font-size: 1.09rem;   
+    text-align: center; 
   }
 
   #top-3 .section-header p{
     font-size: 1.05rem;
     line-height: 1.6;
-    text-align: left;
+    text-align: center;
     font-weight: 500;
+  } 
+   
+  .p-justify{
+    text-align: justify;   
+    padding-right: 15px; 
+  }  
+
+  .grid-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
   }
-}
+
+  .gallery-images {
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 8px;
+  }
+}  
+
