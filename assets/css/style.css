@@ -216,24 +216,6 @@ h1, h2, h3 {
   margin-bottom: 8px;  
 }
 
-.p-justify {
-  text-align: justify;
-}
-
-#gallery{
-  padding-top: 60px;
-  background-color: white;
-  color: #0a192f;
-  padding-bottom: 80px;
-}
-
-.gallery-images img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
 .grid-section {
   display: grid;
   grid-template-columns: 1fr; 
@@ -242,16 +224,58 @@ h1, h2, h3 {
   box-sizing: border-box;
 }
 
+.p-justify {
+  text-align: justify;
+}
+
+#gallery{
+  padding: 30px 5px 30px 40px;
+  background-color: white;
+  color: #0a192f; 
+}
+
+.grid-section-img {
+  display: grid;
+  grid-template-columns: 1fr; 
+  gap: 16px;
+  padding: 0;     
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.gallery h2 {
+  text-align: left;
+}
+
+.gallery p {
+  font-weight: bold;
+}
+
+.gallery-images img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;  
+  border-radius: 8px;  
+}
+
 .gallery-images {
+  width: 100%;       
+  margin: 0 auto 20px auto;  
   aspect-ratio: 1 / 1;
   overflow: hidden;
-  border-radius: 8px;
+  border-radius: 8px;  
+}
+
+.gallery-images img:hover {
+  transform: scale(1.2) translate(-3%, 3%) rotate(8deg);
+  transition: all ease-in-out 0.5s;
 }
 
 #latest-work{
   padding: 60px;
 }
-
 
 #levels{
   padding: 100px;
@@ -460,16 +484,43 @@ h1, h2, h3 {
     padding: 0 20px;
     box-sizing: border-box;
   }
+   
 
   #gallery{
     text-align: center;
-    padding-bottom: 100px;
+    padding-bottom: 80px;
+  }
+
+  #gallery h2 {
+    font-size: 3.2rem;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 8px;
+  }
+
+  #gallery p {
+    font-size: 30px;
+    line-height: 1.6;
+    text-align: center; 
+    font-weight: bold; 
+    margin: 0;      
   }
 
   .gallery-images {
     aspect-ratio: 1 / 1;
     overflow: hidden;
     border-radius: 8px;
+  }
+
+  .grid-section-img {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+    margin-top: 30px;
   }
 }  
 
