@@ -280,17 +280,21 @@ h1, h2, h3 {
 #levels{
   padding: 60px 30px 100px 60px;
   background-color: white;
-  color: #0a192f;  
+  color: #0a192f; 
+  
+}
+
+#levels p {
+  text-align: justify; 
 }
 
 .responsive-table {
   overflow-x: auto; 
   margin-top: 5px;
-}
+  }
 
 table {
   width: 100%;
-  max-width: 600px;
   table-layout: fixed;
   margin: 0;
   border-collapse: collapse;  
@@ -319,15 +323,93 @@ tbody tr:nth-child(even) {
 }
 
 tbody tr:hover {
-  background-color: #eee; 
+  background-color: rgb(191, 191, 191); 
+  transition: all ease-in-out 0.2s;
 }
 
-#footer{
-  padding: 60px;
+#footer {
+  padding: 60px 20px 60px 20px;
 }
 
+#footer .main-header {
+  display: flex;
+  flex-direction: column;   
+  text-align: left;
+  gap: 10px;
+}
 
-/* PC */
+.grid-section-footer h2 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.grid-section-footer p {
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.footer-form fieldset {
+  border: 1px solid #ccc;
+  padding: 20px 15px;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.footer-form legend {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.form-grid label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.form-grid input,
+.form-grid textarea {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.form-grid textarea {
+  min-height: 100px;
+  resize: none;
+}
+
+.form-grid button {
+  width: 100%;
+  padding: 12px;
+  background-color: #0a192f;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.main-header-logo {
+  margin: 0; 
+}
+
+.main-header-logo img {
+  max-height: 160px; 
+  width: auto;
+  display: block;
+  margin: 0 auto;
+}
+
 @media (min-width: 768px) {
   .top-menu-space {
     display: none;
@@ -565,7 +647,7 @@ tbody tr:hover {
     text-align: justify;
     gap: 8px;     
     padding-bottom:50px ;   
-}
+  }
 
   #latest-work h2 {
     text-align: center;
@@ -593,7 +675,42 @@ tbody tr:hover {
 
   #levels p {
     font-size: 20px;
+  }
 
+  #footer .main-header {
+    display: flex;
+    flex-direction: row; 
+    align-items: flex-start !important;
+    padding-top: 0;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .grid-section-footer {
+    margin-top: 0;
+    padding-top: 0;
+    flex: 1;
+  }
+
+  .grid-section-footer h2 {
+    margin-top: 0;
+    line-height: 1.15;
+    font-size: 25px;
+  } 
+
+  .footer-form {
+    margin-top: 0 !important;
+    padding-top: 0;
+    flex: 1; 
+    max-width: 500px; 
+  }  
+
+  .footer-form,
+  .footer-form form,
+  .footer-form fieldset {
+    margin-top: 0;
   }
 }
 
