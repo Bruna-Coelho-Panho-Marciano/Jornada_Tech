@@ -277,11 +277,49 @@ h1, h2, h3 {
   text-align: justify;
 }
 
-
 #levels{
-  padding: 100px;
+  padding: 60px 30px 100px 60px;
   background-color: white;
-  color: #0a192f;
+  color: #0a192f;  
+}
+
+.responsive-table {
+  overflow-x: auto; 
+  margin-top: 5px;
+}
+
+table {
+  width: 100%;
+  max-width: 600px;
+  table-layout: fixed;
+  margin: 0;
+  border-collapse: collapse;  
+}
+
+caption {
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+th, td {
+  padding: 8px 6px; 
+  border: 1px solid #ddd; 
+  font-size: 0.85rem;
+  word-wrap: normal;
+}
+
+thead th {
+  background-color: #f4f4f4; 
+  font-weight: 800;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+tbody tr:hover {
+  background-color: #eee; 
 }
 
 #footer{
@@ -547,5 +585,15 @@ h1, h2, h3 {
     font-size: 20px;    
     margin: 20px 0 40px 0; 
   }  
+
+  #levels h2{
+    font-size: 3.2rem;
+    font-weight: 800;
+  }
+
+  #levels p {
+    font-size: 20px;
+
+  }
 }
 
